@@ -1,8 +1,10 @@
-YYYY-MM-DD HH:MM   12345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890
+YYYY-MM-DD HH:MM x 1234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890
+
 
 1664-01-31 20:52   I read over my vowes, and I hope that every day I shall see more and more the pleasure of looking after my business and laying up of money.
 
 1664-01-31 20:07   I did make up my accounts, and find that I have gained above 50l. this month, and so am worth 858l, the greatest sum I ever was master of.
+
 
 1664-01-30 21:02   Reading the romance over to-night I liked it very well, and wondered a little at myself at my vein at that time when I wrote it.
 
@@ -11,6 +13,7 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 1664-01-30 19:44   Mr. Commander came and we made perfect and signed and sealed my last will and testament, which is so to my mind.
 
 1664-01-30 09:32   Up, and a sorry sermon of a young fellow I knew at Cambridge; but the day kept solemnly for the King’s murder.
+
 
 1664-01-29 13:58   Here was sorry company, so that we had no pleasure, only to bless God to find the difference that is between our condition and heretofore.
 
@@ -24,7 +27,9 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 
 1664-01-29 07:10   Shaving myself (wherein twice now, one after another, I have cut myself much, but I think it is from the bluntness of the razor).
 
+
 1664-01-28 15:30   Took Will coming out of my doors. I told my wife of her keeping him from the office (though God knows my jealous head was the cause of it).
+
 
 1664-01-27 18:55   We called to see Tom, but not at home, though they say he is in a deep consumption, and he will not live two months to an end.
 
@@ -36,7 +41,9 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 
 1664-01-27 12:58   Sir William Petty is one of the most rational men that ever I heard speak with a tongue, having all his notions the most distinct and clear.
 
+
 1664-01-26 11:35   Tom Killigrew told us of a fire in my Lady Castlemaine’s lodging, where she bid 40l. for one to adventure the fetching of a cabinet out.
+
 
 1664-01-25 21:40   Troubled that my Lord Sandwich should continue this strangeness to me that he shows me now a days more than while the thing was fresh.
 
@@ -44,7 +51,9 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 
 1664-01-25 15:15   I did the King good service against the East India Company in the business of sending ships home empty from the Indies contrary to contract.
 
+
 1664-01-24 22:10   Home to supper, and after supper to read a lecture to my wife upon the globes, and so to prayers and to bed.
+
 
 1664-01-23 20:48   Mr. Commander came to me, and we discoursed about my will, which I am resolved to perfect the next week by the grace of God.
 
@@ -52,9 +61,11 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 
 1664-01-23 13:55   I brought down my vyall which Mr. Mallard played on, the first maister that ever touched her yet, and she proves very well.
 
+
 1664-01-22 11:49   To Deptford, and there viewed Sir W. Petty’s vessel; which hath an odd appearance, but not such as people do make of it.
 
 1664-01-22 10:32   To Greenwich to see Mr. Pett and others value the carved work of the “Henrietta” (God knows in an ill manner for the King).
+
 
 1664-01-21 20:24   My wife tells me stories of my uncle’s fond discourses to her to-day, which makes me confident that he has thoughts of kindness for us.
 
@@ -69,6 +80,7 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 1664-01-21 12:20   I went to Leadenhall Street, at the end of Lyme Street, near where the robbery was done; and to St. Mary Axe, where Turner lived.
 
 1664-01-21 08:04   Up, and after sending my wife to my aunt Wight’s to get a place to see Turner hanged, I to the office.
+
 
 1664-01-20 22:07   To bed, after I had by candlelight shaved myself and cut off all my beard clear, which will make my worke a great deal the less in shaving.
 
@@ -86,6 +98,7 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 
 1664-01-20 09:10   My Lord did seal a lease for the house he is now taking in Lincoln’s Inn Fields, which stands him in 250 per annum rent.
 
+
 1664-01-19 22:16   My eyes began to fail me, and be in pain which I never felt to now-a-days, which I impute to sitting up writing and reading by candle-light.
 
 1664-01-19 12:09   Up, without any kindness to my wife, and so to the office, where we sat all the morning.
@@ -93,6 +106,7 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 1664-01-19 00:28   Here was one Mr. Benson, a Dutchman, that pretends to sing well, and I expected great matters but found nothing to be pleased with at all.
 
 1664-01-19 00:27   At my uncle Wight’s, and there we played at cards and went home in a great shower of rain, it having not rained a great while before.
+
 
 1664-01-18 15:20   I hear Turner is found guilty of felony and burglary; and stories of great indiscretion in his argueing. All desirous of his being hanged.
 
@@ -102,6 +116,7 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 
 1664-01-18 07:03   Up, being troubled to find my wife so ready to have me go out of doors. God forgive me for my jealousy!
 
+
 1664-01-17 20:20   My wife and I supped with Sir W. Pen much against my stomach, for the dishes were so deadly foule that I could not endure to look upon them.
 
 1664-01-17 16:34   Ashwell is as merry as ever, and speaks as disconcerned for any difference between us on her going away as ever.
@@ -109,6 +124,7 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 1664-01-17 16:11   Found Ashwell come to see my wife (we having called at her lodging the other day about dressing my wife when my Lord Sandwich dines here).
 
 1664-01-17 09:24   I and my wife to church, where Pembleton appeared, which, God forgive me, did vex me, but I made nothing of it.
+
 
 1664-01-16 22:20   Home to supper and to bed, with my mind un peu troublé pour ce que j’ai fait to-day, but I hope it will be la dernière de toute ma vie.
 
@@ -124,7 +140,9 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 
 1664-01-16 12:32   I hear that Collonell Turner is found guilty of felony at the Sessions in Mr. Tryan’s business, which will save his life.
 
+
 1664-01-15 17:05   My wife tells me that my uncle Wight hath been with her, and played at cards with her, and is inquisitive to know whether she is with child.
+
 
 1664-01-14 22:15   Home, and after a lecture to my wife in her globes, to prayers and to bed.
 
@@ -132,11 +150,13 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 
 1664-01-14 15:24   We sat long upon our design of dividing the Controller’s work into the rest of our hands for the better doing of it, but he would not yield.
 
+
 1664-01-13 20:33   With Mr. Bland to Sir T. Viner’s about pieces of eight for Sir J. Lawson, and so back to my office.
 
 1664-01-13 11:20   Extraordinary good discourse of Dr. Whistler’s upon my question concerning the keeping of masts, he arguing against keeping them dry.
 
 1664-01-13 09:03   To my office a little, and then abroad to many several places about business, among others to the geometrical instrument makers.
+
 
 1664-01-12 22:10   Home to bed, after being at prayers, which is the first time after my late vowe to say prayers in my family twice in every week.
 
@@ -147,6 +167,7 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 1664-01-12 14:36   We had a good dinner, the chief dish a swan roasted, and that excellent meate.
 
 1664-01-12 12:58   Home, and anon comes my uncle Wight and my aunt, with their cozens Mary and Robert, and by chance my uncle Thomas Pepys.
+
 
 1664-01-11 22:07   To bed. The house foul with the washing and quite out of order against to-morrow’s dinner.
 
@@ -164,6 +185,7 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 
 1664-01-11 04:03   Waked by my wife to call the mayds to their wash.
 
+
 1664-01-10 20:52   The things are found in Collonell Turner’s hand, and he and his wife in Newgate for it; of which we are glad, so very a known rogue he was.
 
 1664-01-10 20:50   All our discourse to-night was Mr. Tryan’s late being robbed; and that Collonell Turner, was the man that either did or plotted it.
@@ -171,6 +193,7 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 1664-01-10 19:20   My wife and I to my uncle Wight’s, and eat some of their swan pie, which was good, and I invited them to my house to eat a roasted swan.
 
 1664-01-10 12:35   Mrs. Turner found herself discontented with her late journey, and not well taken by them in the country, they not desiring her coming down.
+
 
 1664-01-09 16:33   To the New Exchange, where we bought things of Mrs. Dorothy Stacy, a pretty woman, and has the modestest look that ever I saw in my life.
 
@@ -184,72 +207,82 @@ YYYY-MM-DD HH:MM   1234567890123456789012345678901234567890123456789012345678901
 
 1664-01-09 12:22   I home to dinner, and by discourse with my wife thought upon inviting my Lord Sandwich to a dinner shortly.
 
-1664-01-08 14:04   W. Symons did make me laugh when he told me how he had to keep in good esteem through eight governments in one year (the year 1659).
 
-1664-01-08 13:22   To hear how W. Symons do look sadly and then talk bawdily and merrily, though his wife was dead but the other day, would make a dogg laugh.
+1664-01-08 14:04   W. Symons did make me laugh and wonder today when he told me how he had made shift to keep in, in good esteem and employment, through eight governments in one year (the year 1659), and then failed unhappy in the ninth, viz. that of the King’s coming in.
 
-1664-01-08 12:14   One Mr. Tryan, a merchant in Lyme-Streete, was robbed last night, and gagged and robbed of 1050l. in money and about 4000l. in jewells.
+1664-01-08 13:22   Lord! to hear how W. Symons do commend and look sadly and then talk bawdily and merrily, though his wife was dead but the other day, would make a dogg laugh.
 
-1664-01-07 16:05   To Auditor Beale’s, and we did look over old ledgers to see in what manner they were kept and indeed it was in an extraordinary good method.
+1664-01-08 12:14   A great talke there was of one Mr. Tryan, an old man, a merchant in Lyme-Streete, robbed last night (his man and mayde being gone out after he was a-bed), and gagged and robbed of 1050l. in money and about 4000l. in jewells, which he had in his house as security for money.
 
-1664-01-07 13:44   To see how Sir W. Pen imitates me, even in his having his chimney piece in his dining room, and in every thing I perceive wherein he can.
 
-1664-01-07 11:58   Up, putting on my best clothes and to the office, where all the morning we sat busy.
+1664-01-07 16:05   With Sir G. Carteret and Sir J. Minnes by appointment to Auditor Beale’s, and there we did with great content look over some old ledgers to see in what manner they were kept, and indeed it was in an extraordinary good method, and such as I do persuade Sir J. Minnes to go upon.
 
-1664-01-06 16:23   Drawing up things about Mr. Wood’s masts, which I expect to have a quarrel about with Sir W. Batten before it be ended, but I care not.
+1664-01-07 13:44 r But to see how Sir W. Pen imitates me in everything, even in his having his chimney piece in his dining room the same with that in my wife’s closett, and in every thing else I perceive wherein he can.
 
-1664-01-06 14:15   Home to dinner with my poor wife, and after dinner read a lecture to her in Geography, which she takes very prettily.
+1664-01-07 12:35   All of us to dinner to Sir W. Pen’s, where a very handsome dinner, Sir J. Lawson among others, and his lady and his daughter, a very pretty lady and of good deportment, with looking upon whom I was greatly pleased.
+
+1664-01-07 11:45   Up, putting on my best clothes and to the office, where all the morning we sat busy.
+
+
+1664-01-06 16:23   And so to the office again, where as busy as ever in my life, one thing after another, and answering people’s business, particularly drawing up things about Mr. Wood’s masts, which I expect to have a quarrel about with Sir W. Batten before it be ended, but I care not.
+
+1664-01-06 14:15   Home to dinner with my poor wife, and after dinner read a lecture to her in Geography, which she takes very prettily and with great pleasure to her and me to teach her.
 
 1664-01-06 12:03   To my office, where very busy all the morning, being indeed over loaded with it through my own desire of doing all I can.
 
-1664-01-06 07:52   I began a practice which I find by the ease I do it with that I shall continue, it saving me money and time; to trimme myself with a razer.
+1664-01-06 07:52   I began a practice which I find by the ease I do it with that I shall continue, it saving me money and time; that is, to trimme myself with a razer: which pleases me mightily.
 
-1664-01-05 21:31   To my office, that through my room being over confounded in business I could stay there no longer, but went home.
 
-1664-01-05 10:03   To our office, where my head being willing to take in all business whatever, I am afraid I shall over clogg myself with it.
+1664-01-05 21:31   I to my office, where busy till late at night, that through my room being over confounded in business I could stay there no longer, but went home, and after a little supper to bed.
 
-1664-01-04 22:01   Making my solemn vowes for the next year, but I fear I have a little too severely bound myself in some things and in too many.
+1664-01-05 12:03   To our office, where we sat all the morning, where my head being willing to take in all business whatever, I am afraid I shall over clogg myself with it. But however, it is my desire to do my duty and shall the willinger bear it.
 
-1664-01-04 16:15   But what will become of my wife’s brother I know not. He is so idle, and out of all capacity, I think, to earn his bread.
 
-1664-01-04 16:13   To White Hall and took up my wife, who is mighty sad to think of her father, who is going into Germany against the Turkes.
+1664-01-04 22:01   Making my solemn vowes for the next year, which I trust in the Lord I shall keep, but I fear I have a little too severely bound myself in some things and in too many, for I fear I may forget some.
 
-1664-01-04 15:02   It pleased me to hear a gallant swear at a man to be so saucy as to strike a ball while his master was playing on the Mall.
+1664-01-04 16:13   Took coach at White Hall and took up my wife, who is mighty sad to think of her father, who is going into Germany against the Turkes; but what will become of her brother I know not. He is so idle, and out of all capacity, I think, to earn his bread.
 
-1664-01-04 14:47   To St. James’s Parke, and there spent an hour or two, it being a pleasant day, seeing people play at Pell Mell.
+1664-01-04 15:02 r It pleased me mightily to hear a gallant, lately come from France, swear at one of his companions for suffering his man (a spruce blade) to be so saucy as to strike a ball while his master was playing on the Mall.
 
-1664-01-04 11:20   To the Tennis Court, and saw the King play at Tennis: but to see how his play was extolled without any cause at all, was a loathsome sight.
+1664-01-04 14:47   To St. James’s Parke, being unwilling to go to spend money at the ordinary, and there spent an hour or two, it being a pleasant day, seeing people play at Pell Mell.
 
-1664-01-04 09:51   Mr. Pierce told me how the Queene is well again, and the King lay with her on Saturday night last; and that she speaks now pretty English.
+1664-01-04 11:20   To the Tennis Court, and there saw the King play at Tennis and others: but to see how the King’s play was extolled without any cause at all, was a loathsome sight, though sometimes, indeed, he did play very well and deserved to be commended; but such open flattery is beastly.
 
-1664-01-04 07:59   To the Duke’s closett, where since his lady was ill, a little red bed of velvet is brought for him to lie alone, which is a very pretty one.
+1664-01-04 09:51   Mr. Pierce, the chyrurgeon, told me among other Court newes, how the Queene is very well again, and the King lay with her on Saturday night last; and that she speaks now very pretty English, and makes her sense out now and then with pretty phrazes.
 
-1664-01-03 21:45   I could not make an end of writing over my vows as I purposed, but I am agreed in every thing how to order myself for the year to come.
+1664-01-04 07:59   I to the Duke’s chamber, and there by and by to his closett, where since his lady was ill, a little red bed of velvet is brought for him to lie alone, which is a very pretty one.
 
-1664-01-03 11:36   I find that though the proper profit of my last year was but 305l, yet I did make it up 444l which in every part of it was unforeseen of me.
 
-1664-01-02 17:43   I took my wife to the King’s house, and saw “The Usurper,” which is no good play, though better than what I saw yesterday.
+1664-01-03 22:50   To bed with great content, but could not make an end of writing over my vows as I purposed, but I am agreed in every thing how to order myself for the year to come, which I trust in God will be much for my good.
 
-1664-01-02 14:28   I will not see above one play in a month at any of the publique theatres till the sum of 50s be spent, then none before New Year’s Day next.
+1664-01-03 21:45 r It was a strange oversight for lack of examining my expenses that I should spend 690l. this year, but for the time to come I have so distinctly settled all my accounts in writing that I do hope I shall hereafter make a better judgment of my spendings than ever.
+
+1664-01-03 21:36   By examining all my books, and the kitchen books, and I find that though the proper profit of my last year was but 305l., yet I did by other gain make it up 444l., which in every part of it was unforeseen of me.
+
+
+1664-01-02 17:43 r I took her to the King’s house, and there met Mr. Nicholson, my old colleague, and saw “The Usurper,” which is no good play, though better than what I saw yesterday.
+
+1664-01-02 14:28 r I will not see above one in a month at any of the publique theatres till the sum of 50s. be spent, and then none before New Year’s Day next, unless that I do become worth 1000l. sooner than then, and then am free to come to some other terms.
 
 1664-01-02 14:20   I took my wife out, for I do find that I am not able to conquer myself as to going to plays till I come to some new vowe concerning it.
 
-1664-01-01 20:28   Ending supper with a mighty laugh, the greatest I have had these many months, at my uncle’s being out in his grace after meat.
 
-1664-01-01 19:37   Back to my uncle Wight’s, and supped with them, but against my stomach out of the offence the sight of my aunt’s hands gives me.
+1664-01-01 20:28 r Ending supper with a mighty laugh, the greatest I have had these many months, at my uncle’s being out in his grace after meat, we rose and broke up, and my wife and I home.
 
-1664-01-01 17:07   "Henry the Eighth" is made up of many patches, that, besides the shows and processions, there is nothing in the world good or well done.
+1664-01-01 19:37 r Thence mightily dissatisfied back at night to my uncle Wight’s, and supped with them, but against my stomach out of the offence the sight of my aunt’s hands gives me.
 
-1664-01-01 17:06   We saw the so much cried-up play of “Henry the Eighth;” which, though I went with resolution to like it, is so simple a thing.
+1664-01-01 17:06 r Here saw the so much cried-up play of “Henry the Eighth;” which, though I went with resolution to like it, is so simple a thing made up of a great many patches, that, besides the shows and processions in it, there is nothing in the world good or well done.
 
-1664-01-01 14:29   My wife and I rose from table, pretending business, and went to the Duke’s house, the first play I have been at these six months.
+1664-01-01 14:29 r My wife and I rose from table, pretending business, and went to the Duke’s house, the first play I have been at these six months, according to my last vowe.
 
-1664-01-01 13:47   There was brought to table a hot pie made of a swan I sent them yesterday, given me by Mr. Howe, but we did not eat any of it.
+1664-01-01 13:47 r There was brought to table a hot pie made of a swan I sent them yesterday, given me by Mr. Howe, but we did not eat any of it.
 
-1664-01-01 13:11   The Dr’s discourse did please me about the disease of the stone, extolling Turpentine, which he told me may be taken in pills with ease.
+1664-01-01 13:11 r The Dr’s. discourse did please me very well about the disease of the stone, above all things extolling Turpentine, which he told me how it may be taken in pills with great ease.
 
-1664-01-01 12:42   To my uncle Wight’s, where Dr. –––, among others, dined, and his wife, a seeming proud conceited woman, I know not what to make of her.
+1664-01-01 12:42   To my uncle Wight’s, where Dr. ⸻, among others, dined, and his wife, a seeming proud conceited woman, I know not what to make of her.
 
-1664-01-01 08:57   Mr Deering came with the best New Year’s gift that ever I had, a bill of exchange drawn upon himself for the payment of 50l. to Mr Luellin.
+1664-01-01 11:30   To the Coffee-house, talking an hour with Coll. Middleton, among other things about a rich widow, young and handsome, of one Sir Nicholas Gold’s, lately fallen, and of great courtiers that already look after her: her husband not dead a week yet. She is reckoned worth 80,000l.
 
-1664-01-01 08:04   Went to bed between 4 and 5 in the morning with my mind in good temper of satisfaction and slept till about 8.
+1664-01-01 08:57 r Among others one came with the best New Year’s gift that ever I had, namely from Mr. Deering, with a bill of exchange drawn upon himself for the payment of 50l. to Mr. Luellin. It being for my use with a letter of compliment.
+
+1664-01-01 08:04   Went to bed between 4 and 5 in the morning with my mind in good temper of satisfaction and slept till about 8, that many people came to speak with me.
