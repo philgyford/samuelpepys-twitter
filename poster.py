@@ -18,6 +18,21 @@ from mastodon import Mastodon, MastodonError
 logging.basicConfig()
 
 
+# Moves the 'last run time' from one value to another, but only if it still
+# holds the value we expect. The check and the set happen in a single step
+# inside Redis, so if two runs start at the same time, only one of them can
+# move the time on; the other one knows it has nothing to do. Without this,
+# both runs would send the same posts. See issue #6.
+ADVANCE_LAST_RUN_TIME_LUA = """
+local current = redis.call('GET', KEYS[1])
+if current == ARGV[1] then
+    redis.call('SET', KEYS[1], ARGV[2])
+    return 1
+end
+return 0
+"""
+
+
 class Poster:
     twitter_consumer_key = ""
     twitter_consumer_secret = ""
@@ -55,6 +70,11 @@ class Poster:
     redis_password = None
     # Will be the redis.Redis() object:
     redis = None
+
+    # The key we store the time we last ran in, and the format we use for it,
+    # in UTC. eg '2014-04-25 18:59:51'
+    last_run_time_key = "last_run_time"
+    last_run_time_format = "%Y-%m-%d %H:%M:%S"
 
     def __init__(self):
         self.logger = logging.getLogger(__name__)
@@ -181,16 +201,18 @@ class Poster:
         self.logger.debug("Last run time: %s", last_run_time)
 
         # We need to have a last_run_time set before we can send any posts.
-        # So the first time this is run, we can't do anythning.
+        # So the first time this is run, we can't do anything.
+        # (We return rather than sys.exit(), so that a process that runs this
+        # repeatedly, like clock.py, keeps going. See issue #3.)
         if last_run_time is None:
             self.set_last_run_time()
             self.logger.warning(
                 "No last_run_time in database.\n"
                 "This must be the first time this has been run.\n"
-                "Settinge last_run_time now.\n"
+                "Setting last_run_time now.\n"
                 "Run the script again in a minute or more, and it should work."
             )
-            sys.exit(0)
+            return
 
         local_time_now = datetime.datetime.now(self.local_tz)
 
@@ -200,14 +222,29 @@ class Poster:
         # eg posts/1660/01.txt
         path = os.path.join(self.project_root, "posts", year_dir, month_file)
 
-        with open(path) as file:
-            lines = [line.strip() for line in file]
+        try:
+            with open(path, encoding="utf-8") as file:
+                lines = [line.strip() for line in file]
+        except FileNotFoundError:
+            # There's nothing to post this month. Don't fall over, and don't
+            # move the last run time on, so we try again next time.
+            # See issue #2.
+            self.logger.error("No posts file for this month: %s", path)
+            return
 
         all_posts = self.get_all_posts(lines)
 
         posts_to_send = self.get_posts_to_send(all_posts, last_run_time, local_time_now)
 
-        self.set_last_run_time()
+        # Move the last run time on to now, but only if no other run has
+        # already moved it on. If two runs started at the same time (eg a
+        # restart while the previous run is still sending) they'd both send
+        # the same posts otherwise. See issue #6.
+        if not self.advance_last_run_time(last_run_time):
+            self.logger.warning(
+                "Another run has already sent posts for this time; doing nothing."
+            )
+            return
 
         # We want to tweet the oldest one first, so reverse list:
         self.send_tweets(posts_to_send[::-1])
@@ -356,12 +393,45 @@ class Poster:
 
         return post
 
+    def now_as_string(self):
+        """
+        The current time in UTC, formatted for storing in Redis,
+        eg '2014-04-25 18:59:51'.
+        """
+        time_now = datetime.datetime.now(datetime.UTC)
+        return time_now.strftime(self.last_run_time_format)
+
     def set_last_run_time(self):
         """
         Set the 'last run time' in the database to now, in UTC.
         """
-        time_now = datetime.datetime.now(datetime.UTC)
-        self.redis.set("last_run_time", time_now.strftime("%Y-%m-%d %H:%M:%S"))
+        self.redis.set(self.last_run_time_key, self.now_as_string())
+
+    def advance_last_run_time(self, previous_run_time):
+        """
+        Move the 'last run time' on to now, in UTC, but only if it still has
+        the value, `previous_run_time`, that we read at the start of this run.
+
+        Checking and setting in a single step in Redis means that if two runs
+        are happening at the same time, only one of them moves the time on.
+        The other one gets False back, and knows it shouldn't send any posts.
+        See issue #6.
+
+        Returns True if we moved the time on, otherwise False.
+        """
+        try:
+            moved_on = self.redis.eval(
+                ADVANCE_LAST_RUN_TIME_LUA,
+                1,
+                self.last_run_time_key,
+                previous_run_time.strftime(self.last_run_time_format),
+                self.now_as_string(),
+            )
+        except redis.RedisError as e:
+            self.logger.error("Couldn't update the last run time: %s", e)
+            return False
+
+        return bool(moved_on)
 
     def get_last_run_time(self):
         """
@@ -370,14 +440,25 @@ class Poster:
         datetime.datetime(2014, 4, 25, 18, 59, 51, tzinfo=<UTC>)
         or `None` if it isn't currently set.
         """
-        last_run_time = self.redis.get("last_run_time")
+        last_run_time = self.redis.get(self.last_run_time_key)
 
         if last_run_time:
             return datetime.datetime.strptime(
-                last_run_time, "%Y-%m-%d %H:%M:%S"
+                last_run_time, self.last_run_time_format
             ).replace(tzinfo=datetime.UTC)
         else:
             return None
+
+    def close(self):
+        """
+        Close the connection to Redis. Processes that make a new Poster for
+        every run should call this when they've finished with it, rather than
+        leaving connections open. See issue #4.
+        """
+        try:
+            self.redis.close()
+        except redis.RedisError as e:
+            self.logger.error("Couldn't close the Redis connection: %s", e)
 
     def modernize_time(self, t):
         """
