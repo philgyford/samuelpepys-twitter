@@ -79,6 +79,11 @@ If you *would* want to post all the past 12 hours worth of posts, set
 Any posts that match those conditions will be posted a couple of seconds apart,
 in the order their datetimes are in.
 
+The time the script last ran is only moved forward by one run at a time. So if
+two runs happen at once (for example, the process restarting while a previous
+run is still sending) only one of them sends the posts, rather than both of
+them sending the same posts twice.
+
 
 ## Replies
 
@@ -189,6 +194,14 @@ Or you could run the clock process which will check for new posts once per
 minute:
 
     $ ./clock.py
+
+### Tests
+
+There are some unit tests for `poster.py`. They use a fake Redis and a fake
+Twitter, so you don't need a Redis server, any API credentials or a network
+connection to run them:
+
+    $ python -m unittest test_poster.py -v
 
 ## Heroku setup
 
